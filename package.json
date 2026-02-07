@@ -1,0 +1,13 @@
+{
+  "name": "sum-project",
+  "version": "1.0.0",
+  "description": "Demo showing how to sum numbers using Array.prototype.reduce()",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js --web",
+    "dev": "node server.js",
+    "test": "node -e \"const {sumArray}=require('./index'); console.log(sumArray([1,2,3])===6? 'OK':'FAIL')\""
+  },
+  "author": "",
+  "license": "MIT"
+}
